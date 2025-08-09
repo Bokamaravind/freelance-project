@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Vision</title>
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+</head>
+<body>
+    <section class="vision-section">
+  <div class="vision-content">
+    <h2 data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">Our Vision</h2>
+    <p data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+      At the core of our leadership vision is the unwavering belief that Artificial Intelligence should be an enabler and not a barrier. We envision a future where AI and ML technologies are no longer confined to tech giants but are accessible, scalable, and impactful for businesses of all sizes. Our mission is to democratize AI by delivering intuitive, secure, and enterprise-ready platforms that remove the complexity of infrastructure and data science, empowering small businesses and enterprises alike to harness AI’s full potential.
+    </p>
+    <p data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+      We aim to lead by innovation—blending cutting-edge cloud-native architectures, open-source standards, and multi-modal intelligence into purpose-built solutions that solve real-world problems. Our leadership is committed to ethical AI adoption, data privacy, and continuous innovation, ensuring that our clients not only keep up with the digital era but stay ahead of it.
+    </p>
+    <p data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+      By fostering a culture of agility, trust, and deep collaboration, we empower organizations to accelerate growth, optimize operations, and deliver superior customer experiences—turning AI from a buzzword into a strategic business advantage.
+    </p>
+  </div>
+
+  <div class="team-section">
+    <div class="team-container">
+      <div class="team-member" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+        <div class="image-container">
+          <img src="assets/person2.jpg" alt="Robert McGrath" />
+        </div>
+        <h3>Mr. Bipin C</h3>
+        <p>Director</p>
+      </div>
+
+      <div class="team-member" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+        <div class="image-container">
+          <img src="assets/person3.jpg" alt="Michelle Mager" />
+        </div>
+        <h3>Mr. Ravi S</h3>
+        <p>Legal Advisor</p>
+      </div>
+
+      <div class="team-member" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+        <div class="image-container">
+          <img src="assets/person1.jpg" alt="Paul Carter" />
+        </div>
+        <h3>CA Abhishek M</h3>
+        <p>Financial Advisor</p>
+      </div>
+        <div class="team-member" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+        <div class=" image-container">
+          <img src="assets/person5.jpg" alt="Paul Carter" />
+        </div>
+        <h3>Nishija (Nikki)</h3>
+        <p>Development Lead</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.vision-section {
+  padding: 40px 20px;
+  background-color: #121212;
+  font-family: sans-serif;
+}
+
+.vision-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.vision-content h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.vision-content p {
+  font-size: 16px;
+  color: #ffffff;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  text-align: justify;
+  font-family: 'Arial', sans-serif;
+}
+
+.vision-content h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 5px;
+  background-color: #00ff37;
+  margin: 10px auto 0;
+}
+
+.team-section {
+  margin-top: 60px;
+}
+
+.team-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  background-color: #06fe44;
+  border-radius: 20px;
+  padding: 40px 20px 20px;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.team-member {
+  text-align: center;
+  padding: 1rem;
+  flex: 1 1 200px;
+  max-width: 250px;
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  margin: 0 auto;
+  background-color: #06fe44;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.image-container:hover {
+  transform: scale(1.05);
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  bottom: 0;
+  border-radius: 10px;
+}
+
+.team-member h3 {
+  font-size: 16px;
+  margin-top: 20px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.team-member p {
+  font-size: 14px;
+  color: #ffffff;
+  position: relative;
+}
+
+.team-member p::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background-color: #00ff37;
+  margin: 10px auto 0;
+}
+
+/* ✅ RESPONSIVE CHANGES */
+@media (max-width: 992px) {
+  .vision-content h2 {
+    font-size: 28px;
+  }
+
+  .vision-content p {
+    font-size: 15px;
+  }
+
+  .image-container {
+    height: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  .vision-content h2 {
+    font-size: 24px;
+  }
+
+  .vision-content p {
+    font-size: 14px;
+  }
+
+  .team-container {
+    background-color: #121212;
+    padding: 20px 10px;
+    gap: 20px;
+  }
+
+  .team-member {
+    flex: 1 1 100%;
+    max-width: 100%;
+    padding: 10px;
+  }
+
+  .image-container {
+    height: 200px;
+  }
+
+  .team-member h3 {
+    font-size: 15px;
+  }
+
+  .team-member p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .vision-content h2 {
+    font-size: 20px;
+  }
+
+  .image-container {
+    height: 180px;
+  }
+}
+
+</style>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+    
+  AOS.init();
+</script>
+</body>
+</html>
